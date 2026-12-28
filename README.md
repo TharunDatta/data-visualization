@@ -1,4 +1,4 @@
-# Project 02 — Data Visualization with Matplotlib & Seaborn
+# Data Visualization with Matplotlib & Seaborn
 
 Analyze the real 244-row Tips dataset with a four-panel 150-DPI dashboard and an extra zero-baseline bar chart. Every visual has appropriate axes, units and a calculated takeaway.
 
